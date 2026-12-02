@@ -14,3 +14,11 @@ const card = {
 };
 
 console.log(card);
+
+const notebook = {
+    id: 123,
+    title: 'Default',
+    cardsPerDay: 5,
+};
+
+console.log(notebook);
